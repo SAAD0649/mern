@@ -1,0 +1,142 @@
+/* Global container */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* Add user button */
+.add-user {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.add-user a {
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.add-user a:hover {
+  background-color: #1d4ed8;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Table header */
+thead {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Table body */
+tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+tbody td {
+  padding: 12px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Actions buttons */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Update button */
+.actions .update {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.actions .update:hover {
+  background-color: #059669;
+}
+
+/* Delete button */
+.actions .delete {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.actions .delete:hover {
+  background-color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  tbody td::before {
+    font-weight: 600;
+    color: #111827;
+  }
+
+  tbody td:nth-child(1)::before { content: "N°"; }
+  tbody td:nth-child(2)::before { content: "Name"; }
+  tbody td:nth-child(3)::before { content: "Email"; }
+  tbody td:nth-child(4)::before { content: "Address"; }
+  tbody td:nth-child(5)::before { content: "Actions"; }
+}
